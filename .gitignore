@@ -1,0 +1,1 @@
+# Python\n__pycache__/\n*.py[cod]\n*.so\n# Virtual environments\n.venv/\nvenv/\nenv/\n# Secrets and local configuration\n.env\n.env.*\n!.env.example\n.streamlit/secrets.toml\n# macOS / editor files\n.DS_Store\n.vscode/\n.idea/\n# Test and cache output\n.pytest_cache/\n.mypy_cache/\n.streamlit/cache/\n
