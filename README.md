@@ -1,6 +1,6 @@
-# VendorIQ — Smarter Selling, Powered by Data & AI
+# InventraAI — Smarter Selling, Powered by Data & AI
 
-VendorIQ is a Streamlit dashboard for electronics-retail sales analytics and product recommendations. It combines interactive business charts with optional local AI recommendations through Ollama (Llama 3).
+InventraAI is a Streamlit dashboard for electronics-retail sales analytics and product recommendations. It combines interactive business charts with optional local AI recommendations through Ollama (Llama 3).
 
 ## Features
 
