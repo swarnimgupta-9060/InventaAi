@@ -40,7 +40,7 @@ VendorIQ/
 ### 1. Download the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/VendorIQ.git
+git clone https://github.com/swarnimgupta-9060/InventaAi.git
 cd VendorIQ
 ```
 
